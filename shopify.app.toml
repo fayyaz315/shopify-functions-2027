@@ -1,0 +1,12 @@
+# Minimal app config so the Shopify CLI can build and run the Functions in this repo locally / in CI.
+# To deploy them, copy extensions/<name> into YOUR app (or run `shopify app config link` here).
+client_id = "00000000000000000000000000000000"
+name = "shopify-functions-2027"
+application_url = "https://example.com"
+embedded = true
+
+[access_scopes]
+scopes = "write_discounts"
+
+[auth]
+redirect_urls = ["https://example.com/api/auth"]

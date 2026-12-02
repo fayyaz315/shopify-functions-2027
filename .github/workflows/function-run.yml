@@ -1,0 +1,27 @@
+# Builds every Function and runs it with Shopify's function-runner on Linux:
+# `shopify app function run` with a real cart input, plus the Vitest fixtures.
+# (Handy on Windows PCs where Smart App Control blocks function-runner.exe.)
+name: function-run
+on:
+  push:
+  workflow_dispatch:
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install -g @shopify/cli@5.1.0
+      - run: npm install
+      - name: Build first-discount
+        working-directory: extensions/first-discount
+        run: shopify app function build --path .
+      - name: Run first-discount with a real cart input
+        working-directory: extensions/first-discount
+        run: |
+          shopify app function run --path . --input tests/input/two-lines.json --export cart-lines-discounts-generate-run
+          shopify app function run --path . --input tests/input/two-lines.json --export cart-lines-discounts-generate-run --json
+      - name: Fixture tests
+        run: npm test

@@ -1,0 +1,9 @@
+{
+  "name": "shopify-functions-2027",
+  "private": true,
+  "license": "MIT",
+  "workspaces": ["extensions/*"],
+  "scripts": {
+    "test": "npm test --workspaces --if-present -- --run"
+  }
+}

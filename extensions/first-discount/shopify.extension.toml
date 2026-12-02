@@ -1,0 +1,17 @@
+api_version = "2027-01"
+
+[[extensions]]
+name = "t:name"
+handle = "first-discount"
+type = "function"
+uid = "15dabe86-ba04-2e4d-4029-7018606993058e7b4746"
+description = "t:description"
+
+  [[extensions.targeting]]
+  target = "cart.lines.discounts.generate.run"
+  input_query = "src/cart_lines_discounts_generate_run.graphql"
+  export = "cart-lines-discounts-generate-run"
+
+  [extensions.build]
+  command = ""
+  path = "dist/function.wasm"

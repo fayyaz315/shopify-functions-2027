@@ -1,0 +1,20 @@
+query CartInput {
+  cart {
+    lines {
+      id
+      quantity
+      merchandise {
+        __typename
+        ... on ProductVariant {
+          product {
+            title
+            hasAnyTag(tags: ["sale-10"])
+          }
+        }
+      }
+    }
+  }
+  discount {
+    discountClasses
+  }
+}
