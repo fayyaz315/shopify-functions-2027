@@ -1,0 +1,41 @@
+{
+  "payload": {
+    "export": "cart-delivery-options-discounts-generate-run",
+    "target": "cart.delivery-options.discounts.generate.run",
+    "input": {
+      "cart": {
+        "cost": {
+          "subtotalAmount": {
+            "amount": "113.0"
+          }
+        },
+        "deliveryGroups": [
+          {
+            "id": "gid://shopify/CartDeliveryGroup/0",
+            "deliveryOptions": [
+              {
+                "handle": "standard-handle",
+                "title": "Standard",
+                "deliveryMethodType": "SHIPPING"
+              },
+              {
+                "handle": "express-handle",
+                "title": "Express",
+                "deliveryMethodType": "SHIPPING"
+              }
+            ]
+          }
+        ]
+      },
+      "discount": {
+        "discountClasses": [
+          "ORDER",
+          "SHIPPING"
+        ]
+      }
+    },
+    "output": {
+      "operations": []
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "payload": {
+    "export": "cart-lines-discounts-generate-run",
+    "target": "cart.lines.discounts.generate.run",
+    "input": {
+      "cart": {
+        "lines": [
+          {
+            "id": "gid://shopify/CartLine/0"
+          },
+          {
+            "id": "gid://shopify/CartLine/1"
+          },
+          {
+            "id": "gid://shopify/CartLine/2"
+          }
+        ]
+      },
+      "discount": {
+        "discountClasses": [
+          "ORDER",
+          "SHIPPING"
+        ]
+      }
+    },
+    "output": {
+      "operations": [
+        {
+          "orderDiscountsAdd": {
+            "candidates": [
+              {
+                "message": "5% OFF ORDERS OVER $100",
+                "targets": [
+                  {
+                    "orderSubtotal": {
+                      "excludedCartLineIds": []
+                    }
+                  }
+                ],
+                "value": {
+                  "percentage": {
+                    "value": 5
+                  }
+                },
+                "conditions": [
+                  {
+                    "orderMinimumSubtotal": {
+                      "minimumAmount": 100,
+                      "excludedCartLineIds": []
+                    }
+                  }
+                ]
+              },
+              {
+                "message": "10% OFF ORDERS OVER $150",
+                "targets": [
+                  {
+                    "orderSubtotal": {
+                      "excludedCartLineIds": []
+                    }
+                  }
+                ],
+                "value": {
+                  "percentage": {
+                    "value": 10
+                  }
+                },
+                "conditions": [
+                  {
+                    "orderMinimumSubtotal": {
+                      "minimumAmount": 150,
+                      "excludedCartLineIds": []
+                    }
+                  }
+                ]
+              }
+            ],
+            "selectionStrategy": "MAXIMUM"
+          }
+        }
+      ]
+    }
+  }
+}

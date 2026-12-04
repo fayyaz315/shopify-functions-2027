@@ -1,0 +1,21 @@
+{
+  "cart": {
+    "lines": [
+      {
+        "id": "gid://shopify/CartLine/0"
+      },
+      {
+        "id": "gid://shopify/CartLine/1"
+      },
+      {
+        "id": "gid://shopify/CartLine/2"
+      }
+    ]
+  },
+  "discount": {
+    "discountClasses": [
+      "ORDER",
+      "SHIPPING"
+    ]
+  }
+}

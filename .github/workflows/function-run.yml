@@ -13,7 +13,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: npm install -g @shopify/cli@5.1.0
+      - run: npm install -g @shopify/cli@5.2.1
       - run: npm install
       - name: Build first-discount
         working-directory: extensions/first-discount
@@ -23,5 +23,15 @@ jobs:
         run: |
           shopify app function run --path . --input tests/input/two-lines.json --export cart-lines-discounts-generate-run
           shopify app function run --path . --input tests/input/two-lines.json --export cart-lines-discounts-generate-run --json
+      - name: Build spend-tiers
+        working-directory: extensions/spend-tiers
+        run: shopify app function build --path .
+      - name: Run spend-tiers (both targets) with real inputs
+        working-directory: extensions/spend-tiers
+        run: |
+          shopify app function run --path . --input tests/input/three-items-151.json --export cart-lines-discounts-generate-run
+          shopify app function run --path . --input tests/input/three-items-151.json --export cart-lines-discounts-generate-run --json
+          shopify app function run --path . --input tests/input/delivery-151-express.json --export cart-delivery-options-discounts-generate-run
+          shopify app function run --path . --input tests/input/delivery-151-express.json --export cart-delivery-options-discounts-generate-run --json
       - name: Fixture tests
         run: npm test
