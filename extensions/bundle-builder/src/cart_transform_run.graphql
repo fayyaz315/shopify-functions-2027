@@ -1,0 +1,28 @@
+query CartTransformRunInput {
+  cart {
+    lines {
+      id
+      quantity
+      cost {
+        amountPerQuantity {
+          amount
+        }
+      }
+      merchandise {
+        __typename
+        ... on ProductVariant {
+          id
+          title
+          bundle: metafield(namespace: "custom", key: "bundle") {
+            jsonValue
+          }
+        }
+      }
+    }
+  }
+  cartTransform {
+    mergeRules: metafield(namespace: "$app", key: "merge-rules") {
+      jsonValue
+    }
+  }
+}

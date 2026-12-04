@@ -1,0 +1,58 @@
+{
+ "cart": {
+  "lines": [
+   {
+    "id": "gid://shopify/CartLine/86b3c0fc-de99-44ad-8d3a-d73d7a964fcb",
+    "quantity": 1,
+    "cost": {
+     "amountPerQuantity": {
+      "amount": "84.0"
+     }
+    },
+    "merchandise": {
+     "__typename": "ProductVariant",
+     "id": "gid://shopify/ProductVariant/68051087622434",
+     "title": null,
+     "bundle": {
+      "jsonValue": {
+       "components": [
+        {
+         "id": "gid://shopify/ProductVariant/67833475367202",
+         "qty": 1,
+         "retail": 38
+        },
+        {
+         "id": "gid://shopify/ProductVariant/67833609486626",
+         "qty": 1,
+         "retail": 36
+        },
+        {
+         "id": "gid://shopify/ProductVariant/67833619382562",
+         "qty": 1,
+         "retail": 18
+        }
+       ]
+      }
+     }
+    }
+   }
+  ]
+ },
+ "cartTransform": {
+  "mergeRules": {
+   "jsonValue": {
+    "merges": [
+     {
+      "parent": "gid://shopify/ProductVariant/68051087786274",
+      "title": "Serum Duo",
+      "components": [
+       "gid://shopify/ProductVariant/67833600606498",
+       "gid://shopify/ProductVariant/67833475367202"
+      ],
+      "percentOff": 15
+     }
+    ]
+   }
+  }
+ }
+}

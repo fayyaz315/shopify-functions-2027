@@ -1,0 +1,98 @@
+{
+  "shopId": 79202877730,
+  "apiClientId": 451957161985,
+  "payload": {
+    "export": "cart-transform-run",
+    "input": {
+      "cart": {
+        "lines": [
+          {
+            "id": "gid://shopify/CartLine/7ed29fbb-8723-4c8d-99e0-bede43746cce",
+            "quantity": 2,
+            "cost": {
+              "amountPerQuantity": {
+                "amount": "38.0"
+              }
+            },
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "id": "gid://shopify/ProductVariant/67833475367202",
+              "title": null,
+              "bundle": null
+            }
+          },
+          {
+            "id": "gid://shopify/CartLine/76398987-8a49-4e9d-b478-0e0e03f147fc",
+            "quantity": 1,
+            "cost": {
+              "amountPerQuantity": {
+                "amount": "32.0"
+              }
+            },
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "id": "gid://shopify/ProductVariant/67833600606498",
+              "title": null,
+              "bundle": null
+            }
+          }
+        ]
+      },
+      "cartTransform": {
+        "mergeRules": {
+          "jsonValue": {
+            "merges": [
+              {
+                "parent": "gid://shopify/ProductVariant/68051087786274",
+                "title": "Serum Duo",
+                "components": [
+                  "gid://shopify/ProductVariant/67833600606498",
+                  "gid://shopify/ProductVariant/67833475367202"
+                ],
+                "percentOff": 15
+              }
+            ]
+          }
+        }
+      }
+    },
+    "inputBytes": 671,
+    "output": {
+      "operations": [
+        {
+          "linesMerge": {
+            "parentVariantId": "gid://shopify/ProductVariant/68051087786274",
+            "title": "Serum Duo",
+            "cartLines": [
+              {
+                "cartLineId": "gid://shopify/CartLine/76398987-8a49-4e9d-b478-0e0e03f147fc",
+                "quantity": 1
+              },
+              {
+                "cartLineId": "gid://shopify/CartLine/7ed29fbb-8723-4c8d-99e0-bede43746cce",
+                "quantity": 1
+              }
+            ],
+            "price": {
+              "percentageDecrease": {
+                "value": 15
+              }
+            }
+          }
+        }
+      ]
+    },
+    "outputBytes": 314,
+    "logs": [],
+    "functionId": "01a240e0-fe41-727d-9517-0fda7e554d40",
+    "fuelConsumed": 430864,
+    "target": "cart.transform.run"
+  },
+  "logType": "function_run",
+  "status": "success",
+  "source": "bundle-builder",
+  "sourceNamespace": "extensions",
+  "logTimestamp": "2026-12-04T12:23:24.120991Z",
+  "localTime": "2026-12-04 17:23:24",
+  "storeName": "wixo-checkout.myshopify.com"
+}

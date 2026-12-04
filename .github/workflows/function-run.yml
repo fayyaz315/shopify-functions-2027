@@ -41,5 +41,13 @@ jobs:
         run: |
           shopify app function run --path . --input tests/input/tee-x6.json --export cart-lines-discounts-generate-run
           shopify app function run --path . --input tests/input/tee-x6.json --export cart-lines-discounts-generate-run --json
+      - name: Build bundle-builder
+        working-directory: extensions/bundle-builder
+        run: shopify app function build --path .
+      - name: Run bundle-builder (cart transform) with a real cart input (Night Skincare Kit)
+        working-directory: extensions/bundle-builder
+        run: |
+          shopify app function run --path . --input tests/input/kit.json --export cart-transform-run
+          shopify app function run --path . --input tests/input/kit.json --export cart-transform-run --json
       - name: Fixture tests
         run: npm test

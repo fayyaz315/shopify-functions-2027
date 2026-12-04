@@ -1,0 +1,61 @@
+{
+  "shopId": 79202877730,
+  "apiClientId": 451957161985,
+  "payload": {
+    "export": "cart-transform-run",
+    "input": {
+      "cart": {
+        "lines": [
+          {
+            "id": "gid://shopify/CartLine/9432ffeb-49c3-4162-a71e-f17b4aa156c1",
+            "quantity": 1,
+            "cost": {
+              "amountPerQuantity": {
+                "amount": "38.0"
+              }
+            },
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "id": "gid://shopify/ProductVariant/67833475367202",
+              "title": null,
+              "bundle": null
+            }
+          }
+        ]
+      },
+      "cartTransform": {
+        "mergeRules": {
+          "jsonValue": {
+            "merges": [
+              {
+                "parent": "gid://shopify/ProductVariant/68051087786274",
+                "title": "Serum Duo",
+                "components": [
+                  "gid://shopify/ProductVariant/67833600606498",
+                  "gid://shopify/ProductVariant/67833475367202"
+                ],
+                "percentOff": 15
+              }
+            ]
+          }
+        }
+      }
+    },
+    "inputBytes": 457,
+    "output": {
+      "operations": []
+    },
+    "outputBytes": 13,
+    "logs": [],
+    "functionId": "01a240e0-fe41-727d-9517-0fda7e554d40",
+    "fuelConsumed": 290242,
+    "target": "cart.transform.run"
+  },
+  "logType": "function_run",
+  "status": "success",
+  "source": "bundle-builder",
+  "sourceNamespace": "extensions",
+  "logTimestamp": "2026-12-04T12:26:00.347405Z",
+  "localTime": "2026-12-04 17:26:00",
+  "storeName": "wixo-checkout.myshopify.com"
+}
