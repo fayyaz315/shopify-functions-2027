@@ -1,0 +1,21 @@
+api_version = "2027-01"
+
+[[extensions]]
+name = "t:name"
+handle = "volume-tiers"
+type = "function"
+uid = "eab578a2-9516-023d-ac4e-eb21b22f636775e9b0d8"
+description = "t:description"
+
+  [[extensions.targeting]]
+  target = "cart.lines.discounts.generate.run"
+  input_query = "src/cart_lines_discounts_generate_run.graphql"
+  input_variables = { namespace = "$app", key = "function-configuration" }
+  export = "cart-lines-discounts-generate-run"
+
+  [extensions.ui]
+  handle = "volume-tiers-ui"
+
+  [extensions.build]
+  command = ""
+  path = "dist/function.wasm"

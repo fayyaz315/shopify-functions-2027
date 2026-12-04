@@ -8,6 +8,15 @@ embedded = true
 [access_scopes]
 scopes = "write_discounts"
 
+# Ep04: the volume-tiers settings metafield on the discount ($app:function-configuration).
+# Without this definition the admin refuses to save it: "Access to this namespace and key on Metafields for this resource type is not allowed."
+[discount.metafields.app.function-configuration]
+type = "json"
+name = "Volume tiers configuration"
+
+  [discount.metafields.app.function-configuration.access]
+  admin = "merchant_read_write"
+
 [auth]
 redirect_urls = ["https://example.com/api/auth"]
 

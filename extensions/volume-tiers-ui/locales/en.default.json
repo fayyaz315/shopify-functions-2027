@@ -1,0 +1,18 @@
+{
+  "name": "Volume tiers settings",
+  "description": "Edit the quantity tiers of the Volume tiers discount Function",
+  "title": "Volume tiers",
+  "help": "Each product line gets the biggest tier its quantity reaches.",
+  "loading": "Loading...",
+  "minQuantity": "Buy at least",
+  "percentage": "Percentage off",
+  "tier": "Tier {{number}}",
+  "units": "units",
+  "collections": {
+    "buttonLabel": "Choose collections",
+    "allProducts": "All products",
+    "collections": "Collections",
+    "appliesTo": "Applies to"
+  },
+  "error": "Could not save the tiers. Please try again."
+}

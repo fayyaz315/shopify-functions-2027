@@ -33,5 +33,13 @@ jobs:
           shopify app function run --path . --input tests/input/three-items-151.json --export cart-lines-discounts-generate-run --json
           shopify app function run --path . --input tests/input/delivery-151-express.json --export cart-delivery-options-discounts-generate-run
           shopify app function run --path . --input tests/input/delivery-151-express.json --export cart-delivery-options-discounts-generate-run --json
+      - name: Build volume-tiers
+        working-directory: extensions/volume-tiers
+        run: shopify app function build --path .
+      - name: Run volume-tiers with a real cart input (6 tees)
+        working-directory: extensions/volume-tiers
+        run: |
+          shopify app function run --path . --input tests/input/tee-x6.json --export cart-lines-discounts-generate-run
+          shopify app function run --path . --input tests/input/tee-x6.json --export cart-lines-discounts-generate-run --json
       - name: Fixture tests
         run: npm test

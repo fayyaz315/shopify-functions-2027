@@ -1,0 +1,41 @@
+{
+  "cart": {
+    "lines": [
+      {
+        "id": "gid://shopify/CartLine/0",
+        "quantity": 6,
+        "merchandise": {
+          "__typename": "ProductVariant",
+          "product": {
+            "title": "Everyday Crew Neck Tee",
+            "inAnyCollection": false
+          }
+        }
+      }
+    ]
+  },
+  "discount": {
+    "discountClasses": [
+      "PRODUCT"
+    ],
+    "metafield": {
+      "jsonValue": {
+        "tiers": [
+          {
+            "minQuantity": 3,
+            "percentage": 5
+          },
+          {
+            "minQuantity": 5,
+            "percentage": 10
+          },
+          {
+            "minQuantity": 10,
+            "percentage": 15
+          }
+        ],
+        "collectionIds": []
+      }
+    }
+  }
+}
