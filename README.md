@@ -19,7 +19,7 @@ Playlist: **Shopify Functions 2027** on YouTube (9 episodes, plus Shorts in "Sho
 
 Videos: [Ep01](https://youtu.be/kxX6LUc1f70) · [Ep02](https://youtu.be/qJtDdPgktns) · [Ep03](https://youtu.be/CpVIC-gykpY) ·
 [Ep04](https://youtu.be/4Fcea8_852I) · [Ep05](https://youtu.be/82AWOVxKd5s) · [Ep06](https://youtu.be/rIeD8DCj9Jk) ·
-[Ep07](https://youtu.be/LiDad_h57a4) · [Ep08](https://youtu.be/Af-AjVeooW4) · Ep09 (finale)
+[Ep07](https://youtu.be/LiDad_h57a4) · [Ep08](https://youtu.be/Af-AjVeooW4) · [Ep09 (finale)](https://youtu.be/H18WPAJc0nw)
 
 ## Use a Function in your own app
 1. Copy `extensions/<name>` into your Shopify app (`shopify app init`, any template).
