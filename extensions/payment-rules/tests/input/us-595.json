@@ -1,0 +1,65 @@
+{
+ "cart": {
+  "cost": {
+   "totalAmount": {
+    "amount": "595.0",
+    "currencyCode": "USD"
+   }
+  },
+  "deliveryGroups": [
+   {
+    "deliveryAddress": {
+     "countryCode": "US"
+    }
+   }
+  ]
+ },
+ "presentmentCurrencyRate": "1.0",
+ "paymentMethods": [
+  {
+   "id": "gid://shopify/PaymentCustomizationPaymentMethod/0",
+   "name": "Deferred"
+  },
+  {
+   "id": "gid://shopify/PaymentCustomizationPaymentMethod/1",
+   "name": "(for testing) Bogus Gateway"
+  },
+  {
+   "id": "gid://shopify/PaymentCustomizationPaymentMethod/2",
+   "name": "Cash on Delivery (COD)"
+  },
+  {
+   "id": "gid://shopify/PaymentCustomizationPaymentMethod/3",
+   "name": "Bank Deposit"
+  },
+  {
+   "id": "gid://shopify/PaymentCustomizationPaymentMethod/4",
+   "name": "Gift card"
+  }
+ ],
+ "paymentCustomization": {
+  "metafield": {
+   "jsonValue": {
+    "hide": [
+     {
+      "method": "Cash on Delivery",
+      "overTotal": 500
+     },
+     {
+      "method": "Cash on Delivery",
+      "countries": [
+       "CA"
+      ]
+     }
+    ],
+    "rename": [
+     {
+      "method": "Bank Deposit",
+      "to": "Bank transfer (within 3 days)"
+     }
+    ],
+    "first": "Bank Deposit"
+   }
+  }
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "shopId": 79202877730,
+ "apiClientId": 451957161985,
+ "payload": {
+  "export": "cart-payment-methods-transform-run",
+  "input": {
+   "cart": {
+    "cost": {
+     "totalAmount": {
+      "amount": "595.0",
+      "currencyCode": "USD"
+     }
+    },
+    "deliveryGroups": [
+     {
+      "deliveryAddress": {
+       "countryCode": "US"
+      }
+     }
+    ]
+   },
+   "presentmentCurrencyRate": "1.0",
+   "paymentMethods": [
+    {
+     "id": "gid://shopify/PaymentCustomizationPaymentMethod/0",
+     "name": "Deferred"
+    },
+    {
+     "id": "gid://shopify/PaymentCustomizationPaymentMethod/1",
+     "name": "(for testing) Bogus Gateway"
+    },
+    {
+     "id": "gid://shopify/PaymentCustomizationPaymentMethod/2",
+     "name": "Cash on Delivery (COD)"
+    },
+    {
+     "id": "gid://shopify/PaymentCustomizationPaymentMethod/3",
+     "name": "Bank Deposit"
+    },
+    {
+     "id": "gid://shopify/PaymentCustomizationPaymentMethod/4",
+     "name": "Gift card"
+    }
+   ],
+   "paymentCustomization": {
+    "metafield": {
+     "jsonValue": {
+      "hide": [
+       {
+        "method": "Cash on Delivery",
+        "overTotal": 500
+       },
+       {
+        "method": "Cash on Delivery",
+        "countries": [
+         "CA"
+        ]
+       }
+      ],
+      "rename": [
+       {
+        "method": "Bank Deposit",
+        "to": "Bank transfer (within 3 days)"
+       }
+      ],
+      "first": "Bank Deposit"
+     }
+    }
+   }
+  },
+  "inputBytes": 740,
+  "output": {
+   "operations": [
+    {
+     "paymentMethodHide": {
+      "paymentMethodId": "gid://shopify/PaymentCustomizationPaymentMethod/2"
+     }
+    },
+    {
+     "paymentMethodRename": {
+      "paymentMethodId": "gid://shopify/PaymentCustomizationPaymentMethod/3",
+      "name": "Bank transfer (within 3 days)"
+     }
+    },
+    {
+     "paymentMethodMove": {
+      "paymentMethodId": "gid://shopify/PaymentCustomizationPaymentMethod/3",
+      "index": 0
+     }
+    }
+   ]
+  },
+  "outputBytes": 318,
+  "logs": [],
+  "functionId": "01a24466-dd06-7e61-81a3-eec4e1ee89fe",
+  "fuelConsumed": 551788,
+  "target": "cart.payment-methods.transform.run"
+ },
+ "logType": "function_run",
+ "status": "success",
+ "source": "payment-rules",
+ "sourceNamespace": "extensions",
+ "logTimestamp": "2026-12-05T04:37:38.968098Z",
+ "localTime": "2026-12-05 09:37:38",
+ "storeName": "wixo-checkout.myshopify.com"
+}
