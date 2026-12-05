@@ -1,0 +1,106 @@
+{
+  "shopId": 79202877730,
+  "apiClientId": 451957161985,
+  "payload": {
+    "export": "cart-fulfillment-constraints-generate-run",
+    "input": {
+      "cart": {
+        "deliverableLines": [
+          {
+            "id": "gid://shopify/DeliverableCartLine/664c45aa-3abf-4c78-9441-e18cf426aa27",
+            "quantity": 1,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "id": "gid://shopify/ProductVariant/67833475367202",
+              "product": {
+                "title": "Retinol 1% Night Serum",
+                "fragile": false,
+                "shipTogether": true
+              }
+            }
+          },
+          {
+            "id": "gid://shopify/DeliverableCartLine/c40cd805-371a-4288-8b19-0a86d1be7924",
+            "quantity": 1,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "id": "gid://shopify/ProductVariant/67833600606498",
+              "product": {
+                "title": "Niacinamide 12% + Zinc Serum",
+                "fragile": false,
+                "shipTogether": true
+              }
+            }
+          },
+          {
+            "id": "gid://shopify/DeliverableCartLine/3f8fa9fd-b61f-48a2-abb2-8f7309bd21df",
+            "quantity": 1,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "id": "gid://shopify/ProductVariant/67833619382562",
+              "product": {
+                "title": "Rose Quartz Face Roller",
+                "fragile": true,
+                "shipTogether": false
+              }
+            }
+          }
+        ]
+      },
+      "locations": [
+        {
+          "id": "gid://shopify/Location/118285795618",
+          "name": "Warehouse"
+        }
+      ]
+    },
+    "inputBytes": 801,
+    "output": {
+      "operations": [
+        {
+          "deliverableLinesMustFulfillFromAdd": {
+            "deliverableLineIds": [
+              "gid://shopify/DeliverableCartLine/3f8fa9fd-b61f-48a2-abb2-8f7309bd21df"
+            ],
+            "locationIds": [
+              "gid://shopify/Location/118285795618"
+            ]
+          }
+        },
+        {
+          "deliverableLinesMustFulfillFromSameLocationAdd": {
+            "deliverableLineIds": [
+              "gid://shopify/DeliverableCartLine/664c45aa-3abf-4c78-9441-e18cf426aa27",
+              "gid://shopify/DeliverableCartLine/c40cd805-371a-4288-8b19-0a86d1be7924"
+            ]
+          }
+        }
+      ]
+    },
+    "outputBytes": 407,
+    "logs": [],
+    "functionId": "01a245ca-3ce8-7c89-a4ad-92a7fccb0a1c",
+    "fuelConsumed": 343088,
+    "target": "cart.fulfillment-constraints.generate.run",
+    "inputQueryVariablesMetafieldValue": {
+      "fragileTags": [
+        "fragile"
+      ],
+      "fragileLocations": [
+        "Warehouse"
+      ],
+      "shipTogetherTags": [
+        "gift-set"
+      ]
+    },
+    "inputQueryVariablesMetafieldNamespace": "$app",
+    "inputQueryVariablesMetafieldKey": "function-configuration"
+  },
+  "logType": "function_run",
+  "status": "success",
+  "source": "fulfillment-rules",
+  "sourceNamespace": "extensions",
+  "logTimestamp": "2026-12-05T11:03:57.436652Z",
+  "localTime": "2026-12-05 16:03:57",
+  "storeName": "wixo-checkout.myshopify.com"
+}

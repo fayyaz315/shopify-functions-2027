@@ -1,0 +1,51 @@
+{
+  "cart": {
+    "deliverableLines": [
+      {
+        "id": "gid://shopify/DeliverableCartLine/664c45aa-3abf-4c78-9441-e18cf426aa27",
+        "quantity": 1,
+        "merchandise": {
+          "__typename": "ProductVariant",
+          "id": "gid://shopify/ProductVariant/67833475367202",
+          "product": {
+            "title": "Retinol 1% Night Serum",
+            "fragile": false,
+            "shipTogether": true
+          }
+        }
+      },
+      {
+        "id": "gid://shopify/DeliverableCartLine/c40cd805-371a-4288-8b19-0a86d1be7924",
+        "quantity": 1,
+        "merchandise": {
+          "__typename": "ProductVariant",
+          "id": "gid://shopify/ProductVariant/67833600606498",
+          "product": {
+            "title": "Niacinamide 12% + Zinc Serum",
+            "fragile": false,
+            "shipTogether": true
+          }
+        }
+      },
+      {
+        "id": "gid://shopify/DeliverableCartLine/3f8fa9fd-b61f-48a2-abb2-8f7309bd21df",
+        "quantity": 1,
+        "merchandise": {
+          "__typename": "ProductVariant",
+          "id": "gid://shopify/ProductVariant/67833619382562",
+          "product": {
+            "title": "Rose Quartz Face Roller",
+            "fragile": true,
+            "shipTogether": false
+          }
+        }
+      }
+    ]
+  },
+  "locations": [
+    {
+      "id": "gid://shopify/Location/118285795618",
+      "name": "Warehouse"
+    }
+  ]
+}

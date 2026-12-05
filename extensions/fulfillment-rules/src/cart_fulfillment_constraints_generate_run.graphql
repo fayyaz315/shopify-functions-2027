@@ -1,0 +1,30 @@
+# The three variables come from the rule's own JSON metafield ($app / function-configuration)
+# through input_variables in shopify.extension.toml, e.g.
+# {"fragileTags":["fragile"],"fragileLocations":["Warehouse"],"shipTogetherTags":["gift-set"]}
+query CartFulfillmentConstraintsGenerateRunInput(
+  $fragileTags: [String!]
+  $shipTogetherTags: [String!]
+  $fragileLocations: [String!]
+) {
+  cart {
+    deliverableLines {
+      id
+      quantity
+      merchandise {
+        __typename
+        ... on ProductVariant {
+          id
+          product {
+            title
+            fragile: hasAnyTag(tags: $fragileTags)
+            shipTogether: hasAnyTag(tags: $shipTogetherTags)
+          }
+        }
+      }
+    }
+  }
+  locations(names: $fragileLocations) {
+    id
+    name
+  }
+}

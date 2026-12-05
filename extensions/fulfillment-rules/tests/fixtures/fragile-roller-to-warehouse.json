@@ -1,0 +1,72 @@
+{
+  "shopId": 79202877730,
+  "apiClientId": 451957161985,
+  "payload": {
+    "export": "cart-fulfillment-constraints-generate-run",
+    "input": {
+      "cart": {
+        "deliverableLines": [
+          {
+            "id": "gid://shopify/DeliverableCartLine/ee1d6599-fe04-4c75-bf25-e57899e18262",
+            "quantity": 1,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "id": "gid://shopify/ProductVariant/67833619382562",
+              "product": {
+                "title": "Rose Quartz Face Roller",
+                "fragile": true,
+                "shipTogether": false
+              }
+            }
+          }
+        ]
+      },
+      "locations": [
+        {
+          "id": "gid://shopify/Location/118285795618",
+          "name": "Warehouse"
+        }
+      ]
+    },
+    "inputBytes": 327,
+    "output": {
+      "operations": [
+        {
+          "deliverableLinesMustFulfillFromAdd": {
+            "deliverableLineIds": [
+              "gid://shopify/DeliverableCartLine/ee1d6599-fe04-4c75-bf25-e57899e18262"
+            ],
+            "locationIds": [
+              "gid://shopify/Location/118285795618"
+            ]
+          }
+        }
+      ]
+    },
+    "outputBytes": 193,
+    "logs": [],
+    "functionId": "01a245ca-3ce8-7c89-a4ad-92a7fccb0a1c",
+    "fuelConsumed": 236953,
+    "target": "cart.fulfillment-constraints.generate.run",
+    "inputQueryVariablesMetafieldValue": {
+      "fragileTags": [
+        "fragile"
+      ],
+      "fragileLocations": [
+        "Warehouse"
+      ],
+      "shipTogetherTags": [
+        "gift-set"
+      ]
+    },
+    "inputQueryVariablesMetafieldNamespace": "$app",
+    "inputQueryVariablesMetafieldKey": "function-configuration"
+  },
+  "logType": "function_run",
+  "status": "success",
+  "source": "fulfillment-rules",
+  "sourceNamespace": "extensions",
+  "logTimestamp": "2026-12-05T10:47:06.215410Z",
+  "localTime": "2026-12-05 15:47:06",
+  "storeName": "wixo-checkout.myshopify.com"
+}

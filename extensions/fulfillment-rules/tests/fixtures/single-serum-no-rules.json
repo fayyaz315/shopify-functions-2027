@@ -1,0 +1,61 @@
+{
+  "shopId": 79202877730,
+  "apiClientId": 451957161985,
+  "payload": {
+    "export": "cart-fulfillment-constraints-generate-run",
+    "input": {
+      "cart": {
+        "deliverableLines": [
+          {
+            "id": "gid://shopify/DeliverableCartLine/68066fe5-5be9-4ec9-a00a-adce66e3aea4",
+            "quantity": 1,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "id": "gid://shopify/ProductVariant/67833600606498",
+              "product": {
+                "title": "Niacinamide 12% + Zinc Serum",
+                "fragile": false,
+                "shipTogether": true
+              }
+            }
+          }
+        ]
+      },
+      "locations": [
+        {
+          "id": "gid://shopify/Location/118285795618",
+          "name": "Warehouse"
+        }
+      ]
+    },
+    "inputBytes": 332,
+    "output": {
+      "operations": []
+    },
+    "outputBytes": 13,
+    "logs": [],
+    "functionId": "01a245ca-3ce8-7c89-a4ad-92a7fccb0a1c",
+    "fuelConsumed": 197801,
+    "target": "cart.fulfillment-constraints.generate.run",
+    "inputQueryVariablesMetafieldValue": {
+      "fragileTags": [
+        "fragile"
+      ],
+      "fragileLocations": [
+        "Warehouse"
+      ],
+      "shipTogetherTags": [
+        "gift-set"
+      ]
+    },
+    "inputQueryVariablesMetafieldNamespace": "$app",
+    "inputQueryVariablesMetafieldKey": "function-configuration"
+  },
+  "logType": "function_run",
+  "status": "success",
+  "source": "fulfillment-rules",
+  "sourceNamespace": "extensions",
+  "logTimestamp": "2026-12-05T10:52:06.023324Z",
+  "localTime": "2026-12-05 15:52:06",
+  "storeName": "wixo-checkout.myshopify.com"
+}

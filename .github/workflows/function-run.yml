@@ -73,5 +73,13 @@ jobs:
         run: |
           shopify app function run --path . --input tests/input/po-box-heavy.json --export cart-validations-generate-run
           shopify app function run --path . --input tests/input/po-box-heavy.json --export cart-validations-generate-run --json
+      - name: Build fulfillment-rules
+        working-directory: extensions/fulfillment-rules
+        run: shopify app function build --path .
+      - name: Run fulfillment-rules (fulfillment constraints) with a real checkout input (fragile roller + gift set)
+        working-directory: extensions/fulfillment-rules
+        run: |
+          shopify app function run --path . --input tests/input/roller-plus-gift-set.json --export cart-fulfillment-constraints-generate-run
+          shopify app function run --path . --input tests/input/roller-plus-gift-set.json --export cart-fulfillment-constraints-generate-run --json
       - name: Fixture tests
         run: npm test

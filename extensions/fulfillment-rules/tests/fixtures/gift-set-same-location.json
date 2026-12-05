@@ -1,0 +1,83 @@
+{
+  "shopId": 79202877730,
+  "apiClientId": 451957161985,
+  "payload": {
+    "export": "cart-fulfillment-constraints-generate-run",
+    "input": {
+      "cart": {
+        "deliverableLines": [
+          {
+            "id": "gid://shopify/DeliverableCartLine/0d4a0ec2-af6a-4a0b-b15c-95543a5c33bb",
+            "quantity": 1,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "id": "gid://shopify/ProductVariant/67833475367202",
+              "product": {
+                "title": "Retinol 1% Night Serum",
+                "fragile": false,
+                "shipTogether": true
+              }
+            }
+          },
+          {
+            "id": "gid://shopify/DeliverableCartLine/3d5e00c8-a8e0-4c5e-9c6b-ca310a7f3ee9",
+            "quantity": 1,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "id": "gid://shopify/ProductVariant/67833600606498",
+              "product": {
+                "title": "Niacinamide 12% + Zinc Serum",
+                "fragile": false,
+                "shipTogether": true
+              }
+            }
+          }
+        ]
+      },
+      "locations": [
+        {
+          "id": "gid://shopify/Location/118285795618",
+          "name": "Warehouse"
+        }
+      ]
+    },
+    "inputBytes": 566,
+    "output": {
+      "operations": [
+        {
+          "deliverableLinesMustFulfillFromSameLocationAdd": {
+            "deliverableLineIds": [
+              "gid://shopify/DeliverableCartLine/0d4a0ec2-af6a-4a0b-b15c-95543a5c33bb",
+              "gid://shopify/DeliverableCartLine/3d5e00c8-a8e0-4c5e-9c6b-ca310a7f3ee9"
+            ]
+          }
+        }
+      ]
+    },
+    "outputBytes": 227,
+    "logs": [],
+    "functionId": "01a245ca-3ce8-7c89-a4ad-92a7fccb0a1c",
+    "fuelConsumed": 272097,
+    "target": "cart.fulfillment-constraints.generate.run",
+    "inputQueryVariablesMetafieldValue": {
+      "fragileTags": [
+        "fragile"
+      ],
+      "fragileLocations": [
+        "Warehouse"
+      ],
+      "shipTogetherTags": [
+        "gift-set"
+      ]
+    },
+    "inputQueryVariablesMetafieldNamespace": "$app",
+    "inputQueryVariablesMetafieldKey": "function-configuration"
+  },
+  "logType": "function_run",
+  "status": "success",
+  "source": "fulfillment-rules",
+  "sourceNamespace": "extensions",
+  "logTimestamp": "2026-12-05T10:58:17.074151Z",
+  "localTime": "2026-12-05 15:58:17",
+  "storeName": "wixo-checkout.myshopify.com"
+}
