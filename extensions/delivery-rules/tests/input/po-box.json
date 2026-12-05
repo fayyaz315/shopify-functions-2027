@@ -1,0 +1,47 @@
+{
+  "cart": {
+    "deliveryGroups": [
+      {
+        "id": "gid://shopify/CartDeliveryGroup/0",
+        "deliveryAddress": {
+          "address1": "PO Box 1234",
+          "address2": null,
+          "countryCode": "US"
+        },
+        "deliveryOptions": [
+          {
+            "handle": "bc6e5684d9a4cd67d50bb32d38563e5b-88efa933b280fd05c2bc77a93d3021ad",
+            "title": "Standard",
+            "cost": {
+              "amount": "19.9"
+            },
+            "deliveryMethodType": "SHIPPING"
+          },
+          {
+            "handle": "bc6e5684d9a4cd67d50bb32d38563e5b-6bbd35f384eb67ed20d13d54e8150880",
+            "title": "Express",
+            "cost": {
+              "amount": "25.32"
+            },
+            "deliveryMethodType": "SHIPPING"
+          }
+        ]
+      }
+    ]
+  },
+  "deliveryCustomization": {
+    "metafield": {
+      "jsonValue": {
+        "hideForPoBox": "Express",
+        "renames": [
+          {
+            "country": "US",
+            "from": "Standard",
+            "to": "Standard - 3 to 5 business days"
+          }
+        ],
+        "cheapestFirst": true
+      }
+    }
+  }
+}

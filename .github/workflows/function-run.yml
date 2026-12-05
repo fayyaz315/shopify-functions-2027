@@ -49,5 +49,13 @@ jobs:
         run: |
           shopify app function run --path . --input tests/input/kit.json --export cart-transform-run
           shopify app function run --path . --input tests/input/kit.json --export cart-transform-run --json
+      - name: Build delivery-rules
+        working-directory: extensions/delivery-rules
+        run: shopify app function build --path .
+      - name: Run delivery-rules (delivery customization) with a real checkout input (PO Box address)
+        working-directory: extensions/delivery-rules
+        run: |
+          shopify app function run --path . --input tests/input/po-box.json --export cart-delivery-options-transform-run
+          shopify app function run --path . --input tests/input/po-box.json --export cart-delivery-options-transform-run --json
       - name: Fixture tests
         run: npm test

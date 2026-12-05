@@ -6,7 +6,7 @@ application_url = "https://example.com"
 embedded = true
 
 [access_scopes]
-scopes = "write_discounts,write_cart_transforms"
+scopes = "write_discounts,write_cart_transforms,write_delivery_customizations"
 
 # Ep04: the volume-tiers settings metafield on the discount ($app:function-configuration).
 # Without this definition the admin refuses to save it: "Access to this namespace and key on Metafields for this resource type is not allowed."
