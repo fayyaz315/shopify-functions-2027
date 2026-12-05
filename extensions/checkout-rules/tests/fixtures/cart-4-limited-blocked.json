@@ -1,0 +1,78 @@
+{
+  "shopId": 79202877730,
+  "apiClientId": 451957161985,
+  "payload": {
+    "export": "cart-validations-generate-run",
+    "input": {
+      "buyerJourney": {
+        "step": "CART_INTERACTION"
+      },
+      "cart": {
+        "cost": {
+          "subtotalAmount": {
+            "amount": "88.0",
+            "currencyCode": "USD"
+          }
+        },
+        "lines": [
+          {
+            "quantity": 4,
+            "merchandise": {
+              "product": {
+                "title": "Merino Wool Beanie",
+                "hasTags": [
+                  {
+                    "tag": "limit-3",
+                    "hasTag": true
+                  },
+                  {
+                    "tag": "heavy",
+                    "hasTag": false
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "deliveryGroups": []
+      },
+      "presentmentCurrencyRate": "1.0",
+      "validation": {
+        "metafield": {
+          "jsonValue": {
+            "maxPerOrder": 3,
+            "minSubtotal": 25,
+            "noPoBoxForHeavy": true
+          }
+        }
+      }
+    },
+    "inputBytes": 329,
+    "output": {
+      "operations": [
+        {
+          "validationAdd": {
+            "errors": [
+              {
+                "message": "Merino Wool Beanie: limit 3 per order. Remove 1 to continue.",
+                "target": "$.cart"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "outputBytes": 122,
+    "logs": [],
+    "functionId": "01a24515-7fc8-776e-a54f-ba369b6f279a",
+    "fuelConsumed": 328979,
+    "target": "cart.validations.generate.run"
+  },
+  "logType": "function_run",
+  "status": "success",
+  "source": "checkout-rules",
+  "sourceNamespace": "extensions",
+  "logTimestamp": "2026-12-05T07:25:24.639115Z",
+  "localTime": "2026-12-05 12:25:24",
+  "storeName": "wixo-checkout.myshopify.com"
+}

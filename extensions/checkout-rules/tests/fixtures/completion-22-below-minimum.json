@@ -1,0 +1,85 @@
+{
+  "shopId": 79202877730,
+  "apiClientId": 451957161985,
+  "payload": {
+    "export": "cart-validations-generate-run",
+    "input": {
+      "buyerJourney": {
+        "step": "CHECKOUT_COMPLETION"
+      },
+      "cart": {
+        "cost": {
+          "subtotalAmount": {
+            "amount": "22.0",
+            "currencyCode": "USD"
+          }
+        },
+        "lines": [
+          {
+            "quantity": 1,
+            "merchandise": {
+              "product": {
+                "title": "Merino Wool Beanie",
+                "hasTags": [
+                  {
+                    "tag": "limit-3",
+                    "hasTag": true
+                  },
+                  {
+                    "tag": "heavy",
+                    "hasTag": false
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "deliveryGroups": [
+          {
+            "deliveryAddress": {
+              "address1": "350 5th Avenue",
+              "address2": null
+            }
+          }
+        ]
+      },
+      "presentmentCurrencyRate": "1.0",
+      "validation": {
+        "metafield": {
+          "jsonValue": {
+            "maxPerOrder": 3,
+            "minSubtotal": 25,
+            "noPoBoxForHeavy": true
+          }
+        }
+      }
+    },
+    "inputBytes": 384,
+    "output": {
+      "operations": [
+        {
+          "validationAdd": {
+            "errors": [
+              {
+                "message": "Minimum order is 25.00 USD. Add 3.00 USD more to check out.",
+                "target": "$.cart"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "outputBytes": 121,
+    "logs": [],
+    "functionId": "01a24515-7fc8-776e-a54f-ba369b6f279a",
+    "fuelConsumed": 341842,
+    "target": "cart.validations.generate.run"
+  },
+  "logType": "function_run",
+  "status": "success",
+  "source": "checkout-rules",
+  "sourceNamespace": "extensions",
+  "logTimestamp": "2026-12-05T07:41:02.326505Z",
+  "localTime": "2026-12-05 12:41:02",
+  "storeName": "wixo-checkout.myshopify.com"
+}

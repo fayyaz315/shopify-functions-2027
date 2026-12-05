@@ -1,0 +1,17 @@
+api_version = "2027-01"
+
+[[extensions]]
+name = "t:name"
+handle = "checkout-rules"
+type = "function"
+uid = "7558a0e3-856c-38c6-cd61-60ed3849e62601422814"
+description = "t:description"
+
+  [[extensions.targeting]]
+  target = "cart.validations.generate.run"
+  input_query = "src/cart_validations_generate_run.graphql"
+  export = "cart-validations-generate-run"
+
+  [extensions.build]
+  command = ""
+  path = "dist/function.wasm"

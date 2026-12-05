@@ -65,5 +65,13 @@ jobs:
         run: |
           shopify app function run --path . --input tests/input/us-595.json --export cart-payment-methods-transform-run
           shopify app function run --path . --input tests/input/us-595.json --export cart-payment-methods-transform-run --json
+      - name: Build checkout-rules
+        working-directory: extensions/checkout-rules
+        run: shopify app function build --path .
+      - name: Run checkout-rules (cart and checkout validation) with a real checkout input (heavy item to a PO Box)
+        working-directory: extensions/checkout-rules
+        run: |
+          shopify app function run --path . --input tests/input/po-box-heavy.json --export cart-validations-generate-run
+          shopify app function run --path . --input tests/input/po-box-heavy.json --export cart-validations-generate-run --json
       - name: Fixture tests
         run: npm test

@@ -1,0 +1,85 @@
+{
+  "shopId": 79202877730,
+  "apiClientId": 451957161985,
+  "payload": {
+    "export": "cart-validations-generate-run",
+    "input": {
+      "buyerJourney": {
+        "step": "CHECKOUT_INTERACTION"
+      },
+      "cart": {
+        "cost": {
+          "subtotalAmount": {
+            "amount": "100.0",
+            "currencyCode": "USD"
+          }
+        },
+        "lines": [
+          {
+            "quantity": 1,
+            "merchandise": {
+              "product": {
+                "title": "Red Snowboard",
+                "hasTags": [
+                  {
+                    "tag": "limit-3",
+                    "hasTag": false
+                  },
+                  {
+                    "tag": "heavy",
+                    "hasTag": true
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "deliveryGroups": [
+          {
+            "deliveryAddress": {
+              "address1": "PO Box 1234",
+              "address2": null
+            }
+          }
+        ]
+      },
+      "presentmentCurrencyRate": "1.0",
+      "validation": {
+        "metafield": {
+          "jsonValue": {
+            "maxPerOrder": 3,
+            "minSubtotal": 25,
+            "noPoBoxForHeavy": true
+          }
+        }
+      }
+    },
+    "inputBytes": 378,
+    "output": {
+      "operations": [
+        {
+          "validationAdd": {
+            "errors": [
+              {
+                "message": "Heavy items can't ship to a PO Box. Please use a street address.",
+                "target": "$.cart.deliveryGroups[0].deliveryAddress.address1"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "outputBytes": 170,
+    "logs": [],
+    "functionId": "01a24515-7fc8-776e-a54f-ba369b6f279a",
+    "fuelConsumed": 359789,
+    "target": "cart.validations.generate.run"
+  },
+  "logType": "function_run",
+  "status": "success",
+  "source": "checkout-rules",
+  "sourceNamespace": "extensions",
+  "logTimestamp": "2026-12-05T07:28:18.884545Z",
+  "localTime": "2026-12-05 12:28:18",
+  "storeName": "wixo-checkout.myshopify.com"
+}

@@ -1,0 +1,39 @@
+query CartValidationsGenerateRunInput {
+  buyerJourney {
+    step
+  }
+  cart {
+    cost {
+      subtotalAmount {
+        amount
+        currencyCode
+      }
+    }
+    lines {
+      quantity
+      merchandise {
+        ... on ProductVariant {
+          product {
+            title
+            hasTags(tags: ["limit-3", "heavy"]) {
+              tag
+              hasTag
+            }
+          }
+        }
+      }
+    }
+    deliveryGroups {
+      deliveryAddress {
+        address1
+        address2
+      }
+    }
+  }
+  presentmentCurrencyRate
+  validation {
+    metafield(namespace: "$app:checkout-rules", key: "function-configuration") {
+      jsonValue
+    }
+  }
+}

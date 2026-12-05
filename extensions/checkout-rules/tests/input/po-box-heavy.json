@@ -1,0 +1,51 @@
+{
+ "buyerJourney": {
+  "step": "CHECKOUT_INTERACTION"
+ },
+ "cart": {
+  "cost": {
+   "subtotalAmount": {
+    "amount": "100.0",
+    "currencyCode": "USD"
+   }
+  },
+  "lines": [
+   {
+    "quantity": 1,
+    "merchandise": {
+     "product": {
+      "title": "Red Snowboard",
+      "hasTags": [
+       {
+        "tag": "limit-3",
+        "hasTag": false
+       },
+       {
+        "tag": "heavy",
+        "hasTag": true
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "deliveryGroups": [
+   {
+    "deliveryAddress": {
+     "address1": "PO Box 1234",
+     "address2": null
+    }
+   }
+  ]
+ },
+ "presentmentCurrencyRate": "1.0",
+ "validation": {
+  "metafield": {
+   "jsonValue": {
+    "maxPerOrder": 3,
+    "minSubtotal": 25,
+    "noPoBoxForHeavy": true
+   }
+  }
+ }
+}
